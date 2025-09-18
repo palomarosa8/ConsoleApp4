@@ -1,0 +1,12 @@
+﻿using system;
+class program
+{
+static void main()
+{
+pessoa pessoa1=new pessoa();
+pessoa1.nome="joao";
+pessoa1.idade=20;
+
+console.writeline($"nome: {pessoa1.nome}, idade: {pessoa1.idade}");
+}
+}
